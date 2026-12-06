@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SpinSpinWheel Privacy Policy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+    :root {
+        --bg: #f9f7fd;
+        --surface: #ffffff;
+        --ink: #211a2e;
+        --muted: #685f78;
+        --accent: #5b34a8;
+        --line: #e5def2;
+        --chip-bg: #efe8fa;
+        --font-display: 'Source Serif 4', 'Noto Serif KR', serif;
+        --font-body: 'Noto Sans KR', 'Source Serif 4', sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+            --bg: #16121e;
+            --surface: #201a2c;
+            --ink: #ece6f6;
+            --muted: #b2a7c6;
+            --accent: #b896f5;
+            --line: #352c45;
+            --chip-bg: #2a2238;
+        }
+    }
+
+    :root[data-theme="dark"] {
+        --bg: #16121e;
+        --surface: #201a2c;
+        --ink: #ece6f6;
+        --muted: #b2a7c6;
+        --accent: #b896f5;
+        --line: #352c45;
+        --chip-bg: #2a2238;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--font-body);
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+        color: var(--accent);
+        text-decoration-thickness: 1px;
+        text-underline-offset: 2px;
+        overflow-wrap: anywhere;
+    }
+
+    a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+        border-radius: 2px;
+    }
+
+    .page {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 56px 16px 96px;
+    }
+
+    header.hero {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        padding-bottom: 32px;
+        margin-bottom: 40px;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .wordmark {
+        font-family: var(--font-display);
+        font-weight: 600;
+        font-size: 15px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--accent);
+    }
+
+    h1 {
+        font-family: var(--font-display);
+        font-weight: 600;
+        font-size: clamp(28px, 4.5vw, 38px);
+        line-height: 1.15;
+        margin: 0;
+        text-wrap: balance;
+    }
+
+    .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 20px;
+        font-size: 14px;
+        color: var(--muted);
+        font-variant-numeric: tabular-nums;
+    }
+
+    .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 6px;
+    }
+
+    .chip {
+        font-size: 12.5px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        color: var(--accent);
+        background: var(--chip-bg);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 5px 12px;
+    }
+
+    .langnav {
+        display: flex;
+        gap: 16px;
+        font-size: 14px;
+        margin-top: 4px;
+    }
+
+    .langnav a { font-weight: 600; }
+
+    section.lang + section.lang {
+        margin-top: 64px;
+        padding-top: 48px;
+        border-top: 1px solid var(--line);
+    }
+
+    .lang-label {
+        font-family: var(--font-display);
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 8px;
+    }
+
+    h2 {
+        font-size: 20px;
+        font-weight: 700;
+        margin: 40px 0 12px;
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+    }
+
+    h2 .num {
+        font-family: var(--font-display);
+        font-weight: 600;
+        color: var(--accent);
+        font-size: 17px;
+        font-variant-numeric: tabular-nums;
+    }
+
+    p, li { max-width: 65ch; }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 14px; padding-left: 1.3em; }
+    li { margin-bottom: 6px; }
+
+    .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 18px 20px;
+        margin: 18px 0;
+    }
+
+    .card p:last-child { margin-bottom: 0; }
+
+    .table-wrap { overflow-x: auto; }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 8px 0 20px;
+        font-size: 14.5px;
+    }
+
+    th, td {
+        text-align: left;
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+    }
+
+    th {
+        font-size: 12.5px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--muted);
+        font-weight: 600;
+    }
+
+    footer {
+        margin-top: 56px;
+        padding-top: 24px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 13.5px;
+    }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header class="hero">
+            <div class="wordmark">SpinSpinWheel · 돌려돌려 돌림판</div>
+            <h1>Privacy Policy</h1>
+            <div class="meta">
+                <span>Effective date: December 6, 2026</span>
+                <span>Developer: Eggstone Soft</span>
+                <span>Contact: eggstone.soft@gmail.com</span>
+            </div>
+            <div class="chips">
+                <span class="chip">AdMob ads</span>
+                <span class="chip">Bluetooth / Wi-Fi</span>
+                <span class="chip">Location (for nearby scan)</span>
+                <span class="chip">No account</span>
+                <span class="chip">No in-app purchases</span>
+                <span class="chip">No data sold</span>
+            </div>
+            <nav class="langnav">
+                <a href="#en">English</a>
+                <a href="#ko">한국어</a>
+            </nav>
+        </header>
+
+        <section id="en" class="lang">
+            <p class="lang-label">English</p>
+
+            <p>SpinSpinWheel ("the App", 돌려돌려 돌림판 in Korean) is a decision wheel app developed by Eggstone Soft ("we", "us"). This policy explains what information the App handles, why, and who it is shared with. It applies to the Android version of SpinSpinWheel distributed on Google Play.</p>
+
+            <h2><span class="num">1</span> Data we do not collect</h2>
+            <p>SpinSpinWheel has no user accounts, no sign-in, no in-app purchases and no server of our own. We never receive, see or store your wheels, their items, your results, your settings or the name you enter.</p>
+
+            <h2><span class="num">2</span> Advertising (Google AdMob)</h2>
+            <p>The App shows banner and interstitial ads served by Google AdMob. To do this, Google's SDK can collect your device's advertising identifier, IP address (from which an approximate location can be estimated), ad interactions and diagnostic information to select, show and measure ads and to prevent fraud. This is handled under Google's own privacy practices, not ours.</p>
+            <p>Where required by law (for example in the EEA and the UK), the App asks for your consent through Google's consent message before personalized ads are shown.</p>
+            <div class="card">
+                <p>Google's data practices for AdMob are described in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">"How Google uses information from sites or apps that use our services"</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. You can reset or delete your advertising ID in your device settings (Settings › Google › Ads).</p>
+            </div>
+
+            <h2><span class="num">3</span> Permissions and why we ask</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Permission</th><th>Used for</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Internet</td>
+                            <td>Loading ads. Spinning wheels does not need the internet.</td>
+                        </tr>
+                        <tr>
+                            <td>Bluetooth, nearby devices (scan / advertise / connect)</td>
+                            <td>Finding and connecting to friends' phones for "Play together", using Google's Nearby Connections API. This feature works without the internet.</td>
+                        </tr>
+                        <tr>
+                            <td>Wi-Fi state</td>
+                            <td>Nearby Connections may use direct local Wi-Fi between phones (not a router or the internet) as a faster connection alongside Bluetooth.</td>
+                        </tr>
+                        <tr>
+                            <td>Location (approximate / precise)</td>
+                            <td>Required by Android for apps that scan for nearby Bluetooth devices. SpinSpinWheel does not read, store or send your location. The permission is only requested when you use "Play together".</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>In a "Play together" room, your name, the items you add, the wheel and the spin results are sent directly to the other phones in the same room (up to 10 people nearby). Nothing about the room, your location or nearby devices is sent to us or to any third party.</p>
+
+            <h2><span class="num">4</span> Sharing</h2>
+            <p>When you tap "Share", the App hands the text (for example a wheel's items or a result) to Android's share sheet, and you choose where it goes. The App does not send anything by itself.</p>
+
+            <h2><span class="num">5</span> Information stored only on your device</h2>
+            <p>The App saves the following on your device using Android's standard app storage, so it is kept between sessions:</p>
+            <ul>
+                <li>Your wheels: titles, items, colors and chance settings</li>
+                <li>Result history: the last 50 results of each wheel and when they happened</li>
+                <li>Settings: sound, vibration, language, theme, wheel colors and spin length</li>
+                <li>The name you use for "Play together"</li>
+            </ul>
+            <p>This information never leaves your device except as described in Sections 3 and 4, and it is deleted when you uninstall the App or clear its data. You can also delete wheels and clear the history at any time in the App.</p>
+
+            <h2><span class="num">6</span> Children's privacy</h2>
+            <p>SpinSpinWheel is a general-audience app. It is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided information through the App, please contact us at the address below.</p>
+
+            <h2><span class="num">7</span> Data retention and deletion</h2>
+            <p>Because we do not operate a server and do not store your information, there is nothing on our side to delete. Uninstalling the App or clearing its data removes everything described in Section 5. To manage the advertising data Google collects, see Section 2.</p>
+
+            <h2><span class="num">8</span> Changes to this policy</h2>
+            <p>If this policy changes, the updated version will be published at this same address with a new effective date.</p>
+
+            <h2><span class="num">9</span> Contact</h2>
+            <p>Questions about this policy can be sent to <a href="mailto:eggstone.soft@gmail.com">eggstone.soft@gmail.com</a>.</p>
+        </section>
+
+        <section id="ko" class="lang" lang="ko">
+            <p class="lang-label">한국어</p>
+
+            <p>돌려돌려 돌림판(영문명 SpinSpinWheel, "본 앱")은 Eggstone Soft("개발자")가 만든 결정 돌림판 앱입니다. 이 문서는 본 앱이 어떤 정보를 다루는지, 왜 다루는지, 누구와 공유되는지 설명합니다. Google Play로 배포되는 안드로이드 버전에 적용됩니다.</p>
+
+            <h2><span class="num">1</span> 수집하지 않는 정보</h2>
+            <p>본 앱에는 회원가입, 로그인, 인앱 결제, 개발자 서버가 없습니다. 개발자는 사용자의 돌림판과 항목, 결과, 설정, 입력한 이름을 받거나 보거나 저장하지 않습니다.</p>
+
+            <h2><span class="num">2</span> 광고 (Google AdMob)</h2>
+            <p>본 앱은 Google AdMob의 배너 광고와 전면 광고를 표시합니다. 이를 위해 Google SDK가 기기의 광고 ID, IP 주소(대략적인 위치를 추정할 수 있음), 광고 반응, 진단 정보를 수집해 광고를 고르고 보여주고 측정하며 부정 행위를 막는 데 쓸 수 있습니다. 이 정보는 개발자가 아닌 Google의 개인정보 처리방침에 따라 처리됩니다.</p>
+            <p>법에서 요구하는 지역(예: 유럽경제지역, 영국)에서는 맞춤 광고를 보여주기 전에 Google의 동의 화면으로 동의를 받습니다.</p>
+            <div class="card">
+                <p>AdMob의 데이터 처리 방식은 <a href="https://policies.google.com/technologies/partner-sites?hl=ko" target="_blank" rel="noopener">"Google 서비스를 사용하는 사이트 또는 앱의 정보를 Google이 사용하는 방법"</a>과 <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">Google 개인정보처리방침</a>에 설명되어 있습니다. 광고 ID는 기기의 설정 › Google › 광고에서 재설정하거나 삭제할 수 있습니다.</p>
+            </div>
+
+            <h2><span class="num">3</span> 권한과 사용 이유</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>권한</th><th>사용 목적</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>인터넷</td>
+                            <td>광고를 불러옵니다. 돌림판을 돌리는 데에는 인터넷이 필요 없습니다.</td>
+                        </tr>
+                        <tr>
+                            <td>블루투스, 근처 기기 (검색·알림·연결)</td>
+                            <td>"함께 돌리기"에서 Google Nearby Connections API로 친구들의 폰을 찾고 연결합니다. 이 기능은 인터넷 없이 동작합니다.</td>
+                        </tr>
+                        <tr>
+                            <td>Wi-Fi 상태</td>
+                            <td>Nearby Connections가 블루투스와 함께 폰끼리 직접 잇는 로컬 Wi-Fi(공유기·인터넷 아님)를 더 빠른 연결 수단으로 쓸 수 있습니다.</td>
+                        </tr>
+                        <tr>
+                            <td>위치 (대략·정확)</td>
+                            <td>근처 블루투스 기기를 검색하는 앱에 안드로이드가 요구하는 권한입니다. 본 앱은 위치를 읽거나 저장하거나 보내지 않으며, "함께 돌리기"를 사용할 때만 권한을 요청합니다.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>"함께 돌리기" 방에서는 내 이름, 내가 넣은 항목, 돌림판과 돌린 결과가 같은 방에 있는 근처 폰(최대 10명)으로 직접 전달됩니다. 방 내용, 위치, 근처 기기 정보는 개발자나 제3자에게 전송되지 않습니다.</p>
+
+            <h2><span class="num">4</span> 공유</h2>
+            <p>"공유"를 누르면 본 앱은 글(예: 돌림판 항목이나 결과)을 안드로이드 공유 창에 넘기고, 보낼 곳은 사용자가 고릅니다. 본 앱이 스스로 무언가를 보내지는 않습니다.</p>
+
+            <h2><span class="num">5</span> 기기에만 저장되는 정보</h2>
+            <p>본 앱은 앱을 다시 열어도 유지되도록 안드로이드 표준 앱 저장소에 다음 정보를 저장합니다.</p>
+            <ul>
+                <li>내 돌림판: 제목, 항목, 색, 확률 설정</li>
+                <li>결과 기록: 돌림판마다 최근 결과 50개와 시각</li>
+                <li>설정: 효과음, 진동, 언어, 화면 테마, 돌림판 색, 회전 시간</li>
+                <li>"함께 돌리기"에서 쓰는 이름</li>
+            </ul>
+            <p>이 정보는 3번·4번 항목에서 설명한 경우를 빼고는 기기 밖으로 나가지 않으며, 앱을 삭제하거나 앱 데이터를 지우면 함께 삭제됩니다. 돌림판 삭제와 기록 지우기는 앱 안에서 언제든 할 수 있습니다.</p>
+
+            <h2><span class="num">6</span> 아동 개인정보 보호</h2>
+            <p>본 앱은 누구나 쓸 수 있는 앱입니다. 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다. 아동이 본 앱을 통해 정보를 제공했다고 생각되면 아래 연락처로 알려 주세요.</p>
+
+            <h2><span class="num">7</span> 보관 및 삭제</h2>
+            <p>개발자는 서버를 운영하지 않고 사용자 정보를 저장하지 않으므로, 개발자 쪽에서 삭제할 정보가 없습니다. 앱을 삭제하거나 앱 데이터를 지우면 5번 항목의 정보가 모두 삭제됩니다. Google이 수집하는 광고 데이터 관리는 2번 항목을 참고해 주세요.</p>
+
+            <h2><span class="num">8</span> 정책 변경</h2>
+            <p>이 정책이 바뀌면 같은 주소에 새 시행일과 함께 갱신된 내용을 게시합니다.</p>
+
+            <h2><span class="num">9</span> 문의</h2>
+            <p>이 정책에 대한 문의는 <a href="mailto:eggstone.soft@gmail.com">eggstone.soft@gmail.com</a>으로 보내 주세요.</p>
+        </section>
+
+        <footer>
+            SpinSpinWheel Privacy Policy · Eggstone Soft · last updated December 6, 2026.
+        </footer>
+    </div>
+</body>
+</html>
